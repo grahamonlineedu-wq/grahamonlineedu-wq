@@ -1,9 +1,3 @@
-
-
-Save: `Ctrl+O`, Enter, `Ctrl+X`
-
-### 2. Create your GitHub Profile README like `seehiong`
-
 GitHub shows a special README if you create a repo with the **exact same name as your username**.
 
 **Step 1: Create the special repo**
