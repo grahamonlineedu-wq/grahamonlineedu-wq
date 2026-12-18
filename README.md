@@ -1,16 +1,3 @@
-GitHub shows a special README if you create a repo with the **exact same name as your username**.
-
-**Step 1: Create the special repo**
-1. Go to GitHub → New repository
-2. Repository name: `grahamonlineedu-wq` ← must match your username exactly
-3. Check “Public”
-4. Check “Add a README file”
-5. Click “Create repository”
-
-**Step 2: Edit `grahamonlineedu-wq/README.md`**
-Use this template based on the screenshot style:
-
-```md
 ### Hi there, I'm Grahm 👋
 
 I'm a Software Developer focused on building fast, accessible web apps with modern JavaScript frameworks.
@@ -36,6 +23,6 @@ I'm a Software Developer focused on building fast, accessible web apps with mode
 ### 🔗 Connect With Me
 
 - 🌐 **Portfolio:** https://grahmseinstein-dev-portfolio.vercel.app
-- 💼 **LinkedIn:** https://linkedin.com/in/your-handle
+- 💼 **LinkedIn:** https://www.linkedin.com/in/graham-johnson-80a9753bb
 - 📧 **Email:** grahamonline.edu@gmail.com
          ** gramstechblog247@gmail.com 
